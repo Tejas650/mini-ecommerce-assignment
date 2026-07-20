@@ -50,5 +50,5 @@ A full write-up is available in [DECISIONS.md](DECISIONS.md). Here is a quick su
 - **Deep Linking**: Syncs selected color/size variants to URL query parameters so that specific variant pages are shareable.
 
 ## Live URL
-Live URL: [Insert live deployment URL here] (e.g. Vercel, Netlify, etc.)
+Live URL: [https://mini-ecommerce-assignment-omega.vercel.app](https://mini-ecommerce-assignment-omega.vercel.app)
 
