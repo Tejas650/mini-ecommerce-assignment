@@ -1,0 +1,116 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: $navbar-height;
+  background-color: rgba(252, 252, 253, 0.8);
+  backdrop-filter: $glass-backdrop-blur;
+  -webkit-backdrop-filter: $glass-backdrop-blur;
+  border-bottom: 1px solid transparent;
+  z-index: 1000;
+  transition: all $transition-normal;
+
+  &.scrolled {
+    background-color: rgba(252, 252, 253, 0.9);
+    border-bottom: 1px solid $color-border;
+    box-shadow: $shadow-sm;
+  }
+}
+
+.navContainer {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  
+  .logoIcon {
+    font-size: 24px;
+    transition: transform $transition-fast;
+  }
+
+  .logoText {
+    font-family: $font-display;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    background: linear-gradient(135deg, $color-primary, $color-primary-hover);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  &:hover {
+    .logoIcon {
+      transform: scale(1.1) rotate(-5deg);
+    }
+  }
+}
+
+.cartButton {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: $border-radius-full;
+  background-color: $color-bg-secondary;
+  transition: all $transition-fast;
+  color: $color-text-primary;
+
+  &:hover {
+    background-color: $color-primary-light;
+    color: $color-primary;
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.iconWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cartIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: $color-accent;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: $border-radius-full;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid $color-bg-primary;
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
